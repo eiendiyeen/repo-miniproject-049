@@ -1,20 +1,17 @@
-const express = require('express');
+const express = require("express");
 const app = express();
 
-const PORT = process.env.PORT || 3000;
-
-// Endpoint utama
-app.get('/', (req, res) => {
-    res.send('App Service berjalan');
+app.get("/", (req, res) => {
+  res.send("Halo Azure App Service");
 });
 
-// Endpoint waktu
-app.get('/waktu', (req, res) => {
-    res.json({
-        serverTime: new Date().toISOString()
-    });
+app.get("/waktu", (req, res) => {
+  res.json({
+    serverTime: new Date().toISOString()
+  });
 });
 
-app.listen(PORT, () => {
-    console.log(`Server berjalan di port ${PORT}`);
+const port = process.env.PORT || 3000;
+app.listen(port, () => {
+  console.log("Server berjalan");
 });
