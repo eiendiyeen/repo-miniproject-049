@@ -34,7 +34,7 @@
       const jumlah = document.getElementById("jumlah").value;
       const jenis = document.getElementById("jenis").value;
 
-      const url = "URL_FUNCTION_KAMU/api/HttpPraktikum?jumlah=" + jumlah + "&jenis=" + jenis;
+      const url = "https://func-serverless-miniprojek-hhfkcpddhpayfzb8.southeastasia-01.azurewebsites.net/api/HttpMiniProjek?jumlah=40&jenis=snack" + jumlah + "&jenis=" + jenis;
 
       const response = await fetch(url);
       const data = await response.json();
